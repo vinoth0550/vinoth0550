@@ -5,7 +5,7 @@
 
 ### AI/ML Engineer | Generative AI | LLM | RAG | Multimodal AI
 
-20Multimodal%20Systems&descAlignY=58&descSize=16&animation=fadeIn" />
+
 
 ### Building AI systems beyond the model API.
 
