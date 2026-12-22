@@ -5,64 +5,73 @@
 
 ### AI/ML Engineer | Generative AI | LLM | RAG | Multimodal AI
 
-I am an AI/ML Engineer passionate about building practical AI-powered applications and intelligent systems.
+20Multimodal%20Systems&descAlignY=58&descSize=16&animation=fadeIn" />
 
-- 🤖 Working on Generative AI and LLM-powered applications.
-- 🧠 Experience building RAG systems, AI agents and multimodal applications.
-- ⚙️ Backend development using Python, FastAPI and MongoDB.
-- 🔍 Exploring AI agents, MCP servers and advanced AI architectures.
-- 🚀 Focused on building scalable, production-ready AI solutions.
+### Building AI systems beyond the model API.
 
----
+`LLM Systems` · `Multimodal AI` · `AI Infrastructure` · `Model Orchestration`
 
-### 🛠️ Technical Skills
+</div>
 
-**Programming & Backend**
+## About
 
-Python | OOP | FastAPI | REST APIs | SQL | MongoDB
+I'm an **AI/ML Engineer & AI Team Lead** building AI-powered products from model integration through production deployment.
 
-**Generative AI & Machine Learning**
+My work spans **LLMs, vision, speech and generative media**, with a focus on the engineering around them — orchestration, structured outputs, scalable services, reliability and production AI architecture.
 
-LLMs | RAG | Prompt Engineering | Multimodal AI | AI Agents | Vector Databases | MCP
+> **Models are components. Products are systems.**
 
-**Tools & Technologies**
+## Engineering Focus
 
-Git | GitHub | Docker | Postman | VS Code | OpenAI API
+<table>
+<tr>
+<td width="50%" valign="top">
 
----
+### ◈ Generative & Multimodal AI
+LLM, vision, speech and generative-media workflows designed around real product requirements.
 
-### 🚀 Featured Projects
+</td>
+<td width="50%" valign="top">
 
-**1. TOICE – AI-Powered Task Intelligence System**
+### ◇ Model Orchestration
+Prompt systems, structured outputs, validation and multi-model execution pipelines.
 
-- AI-powered transcription and summarization.
-- Organization-specific intelligent reporting.
-- Multiple user perspectives and role-based reporting.
-- AI integration using OpenAI models.
+</td>
+</tr>
 
-**2. RESDP – AI-Powered Resume Banner Generation**
+<tr>
+<td width="50%" valign="top">
 
-- Automated professional resume banner generation.
-- AI-based image generation and validation.
-- OpenAI image generation integration.
-- Cloud storage and FastAPI backend.
+### ⬡ AI Infrastructure
+APIs, queues, workload orchestration and stateful processing for AI-heavy applications.
 
-**3. RAG-Based AI Applications**
+</td>
+<td width="50%" valign="top">
 
-- Retrieval-Augmented Generation systems.
-- Context-aware question answering.
-- Document processing and information retrieval.
+### △ Production Architecture
+Reliability, observability, failure recovery and scalable AI application design.
 
----
+</td>
+</tr>
+</table>
 
-### 💻 Languages and Tools
+## Stack
+<br>
+<div align="center">
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
-[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
-[![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com/)
-[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+<img src="https://skillicons.dev/icons?i=python,fastapi,mongodb,redis,docker,git,github,postman&theme=dark" />
+
+<br>
+
+</div>
+
+## Now
+
+```text
+BUILDING   →  Production AI products & multimodal workflows
+IMPROVING  →  Model orchestration, reliability & AI infrastructure
+LEADING    →  AI engineering projects & developers
+```
 
 
 
