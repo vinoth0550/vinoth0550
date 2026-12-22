@@ -1,4 +1,4 @@
-# Hi, I'm Vinoth L. 👋
+# Hi, I'm Vinoth L 👋
 
 <!-- Replace this with your uploaded banner image -->
 <img src="./assets/portfolio_banner.png" width="100%" alt="Vinoth L - AI/ML Engineer"/>
