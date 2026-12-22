@@ -76,10 +76,10 @@ Git | GitHub | Docker | Postman | VS Code | OpenAI API
 
 ### 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vinoth0627/)
 
-📧 Email: YOUR_EMAIL
+📧 Email: vinothofficial0550@gmail.com
 
 ---
 
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+⭐ Thanks for visiting my profile! Feel free to connect with me.
